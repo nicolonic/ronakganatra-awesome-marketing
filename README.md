@@ -99,6 +99,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 
 - [Really Good Emails](https://reallygoodemails.com/) - Email inspiration for every email use case
 - [They Sent It](https://theysentit.com/) - Free archive of real marketing emails from 60,000+ brands, searchable by brand and email platform
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), Unified Inbox, 2-way Attio & HubSpot sync, and Connected Apps MCP
 
 # Design Inspiration
 
